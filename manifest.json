@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Ejaz & Asif Transport Helper",
+  "version": "1.0.0",
+  "description": "A practical UAE moving and transport helper with checklists, packing tips, and useful transport links.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "transport-helper@eatransport.ae",
+      "strict_min_version": "109.0"
+    }
+  },
+  "action": {
+    "default_title": "Transport Helper",
+    "default_popup": "popup.html"
+  }
+}
